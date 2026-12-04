@@ -63,6 +63,28 @@
       line-height: .88;
       letter-spacing: -.06em;
     }
+    .site-links {
+      position: absolute;
+      z-index: 3;
+      left: 2.5%;
+      bottom: 5%;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.5rem;
+    }
+    .site-link {
+      color: #2e1720;
+      font: 600 .75rem/1.2 Arial, sans-serif;
+      letter-spacing: .12em;
+      text-decoration: none;
+      text-transform: uppercase;
+      border-bottom: 1px solid currentColor;
+      padding-bottom: .3rem;
+    }
+    .site-link:focus-visible {
+      outline: 2px solid currentColor;
+      outline-offset: 4px;
+    }
     @media (max-aspect-ratio: 1/1) {
       .silk {
         width: 180%;
@@ -74,6 +96,7 @@
       h1 { inset: 2.5% 2.5% auto; text-align: center; }
       .first { font-size: 17vw; }
       .last { font-size: 31vw; margin: 0; }
+      .site-links { left: 50%; justify-content: center; transform: translateX(-50%); }
     }
   </style>
 </head>
@@ -81,6 +104,8 @@
   <main>
     <svg class="silk" viewBox="0 0 700 540" aria-hidden="true" focusable="false"></svg>
     <h1><span class="first">Marianne</span> <span class="last">Albay</span></h1>
+    <nav class="site-links" aria-label="Links">
+    </nav>
     <div class="frame" aria-hidden="true"></div>
   </main>
   <script>
