@@ -15,6 +15,7 @@
       position: relative;
       isolation: isolate;
       min-height: 30rem;
+      min-height: min(30rem, 100svh);
       height: 100vh;
       height: 100svh;
       overflow: hidden;
@@ -70,20 +71,32 @@
       bottom: 5%;
       display: flex;
       flex-wrap: wrap;
-      gap: 1.5rem;
+      max-width: 95%;
+      gap: .75rem;
     }
     .resume-link {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 44px;
       color: #2e1720;
+      background: #f1ece2;
       font: 600 .75rem/1.2 Arial, sans-serif;
       letter-spacing: .12em;
       text-decoration: none;
       text-transform: uppercase;
-      border-bottom: 1px solid currentColor;
-      padding-bottom: .3rem;
+      white-space: nowrap;
+      border: 1px solid #2e1720;
+      padding: .8rem 1rem;
+    }
+    .resume-link:hover {
+      color: #f1ece2;
+      background: #2e1720;
     }
     .resume-link:focus-visible {
-      outline: 2px solid currentColor;
-      outline-offset: 4px;
+      outline: 2px solid #2e1720;
+      outline-offset: 3px;
+      box-shadow: 0 0 0 6px #f1ece2;
     }
     @media (max-aspect-ratio: 1/1) {
       .silk {
@@ -96,7 +109,7 @@
       h1 { inset: 2.5% 2.5% auto; text-align: center; }
       .first { font-size: 17vw; }
       .last { font-size: 31vw; margin: 0; }
-      .resume-links { left: 50%; justify-content: center; transform: translateX(-50%); }
+      .resume-links { left: 2.5%; right: 2.5%; justify-content: center; }
     }
   </style>
 </head>
@@ -104,8 +117,9 @@
   <main>
     <svg class="silk" viewBox="0 0 700 540" aria-hidden="true" focusable="false"></svg>
     <h1><span class="first">Marianne</span> <span class="last">Albay</span></h1>
-    <nav class="resume-links" aria-label="Resume">
+    <nav class="resume-links" aria-label="Links">
       <a class="resume-link" href="Marianne_Albay_Resume.pdf">View resume</a>
+      <a class="resume-link" href="demo/" target="_blank" rel="noopener noreferrer" aria-label="Watch the project demo (opens in a new tab)">Project demo &#8599;</a>
     </nav>
     <div class="frame" aria-hidden="true"></div>
   </main>

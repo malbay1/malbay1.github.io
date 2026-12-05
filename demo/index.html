@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f1ece2">
+  <title>Project demo - Marianne Albay</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400&display=swap" rel="stylesheet">
+  <style>
+    * { box-sizing: border-box; }
+    html, body { margin: 0; background: #f1ece2; color: #2e1720; }
+    body { font: 14px/1.5 Arial, sans-serif; }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+      padding: 1.25rem 2.5%;
+      border-bottom: 1px solid #2e172033;
+    }
+    header a {
+      color: inherit;
+      text-decoration: none;
+      font: 400 1.3rem/1.2 "Bodoni Moda", Didot, "Times New Roman", serif;
+    }
+    header span { font-size: .75rem; letter-spacing: .12em; text-transform: uppercase; }
+    a:focus-visible, video:focus-visible { outline: 2px solid #2e1720; outline-offset: 4px; }
+    main { width: min(95%, 64rem); margin: 0 auto; padding: 2rem 0; }
+    .intro { max-width: 46rem; margin-bottom: 1.5rem; }
+    .eyebrow { margin: 0 0 .45rem; color: #654e55; font-size: .72rem; letter-spacing: .14em; text-transform: uppercase; }
+    h1 { margin: 0; font: 400 clamp(2rem, 5vw, 3.25rem)/1.08 "Bodoni Moda", Didot, "Times New Roman", serif; letter-spacing: -.035em; }
+    .intro p:last-child { max-width: 42rem; margin: .85rem 0 0; color: #654e55; font-size: 1rem; }
+    figure { margin: 0; }
+    video { display: block; width: 100%; height: auto; border: 1px solid #2e172033; border-radius: 8px; background: #182e29; }
+    figcaption { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem 1rem; margin-top: 1rem; color: #654e55; font-size: .8rem; }
+    @media (max-width: 40rem) { main { padding-top: 1.25rem; } }
+  </style>
+</head>
+<body>
+  <header>
+    <a href="../">Marianne Albay</a>
+    <span>Project demo</span>
+  </header>
+  <main>
+    <section class="intro" aria-labelledby="demo-title">
+      <p class="eyebrow">Guided Notes &middot; Prototype walkthrough</p>
+      <h1 id="demo-title">A clearer first step toward court.</h1>
+      <p>Guided Notes is a Washington-focused prototype that helps people organize details for a protection-order process, one step at a time. This video shows the guided questions and the preparation summary it creates.</p>
+    </section>
+    <figure>
+      <video controls playsinline preload="metadata" width="1280" height="900"
+        poster="media/poster.png" aria-label="Guided Notes application walkthrough" aria-describedby="demo-caption">
+        <source src="media/walkthrough.mp4" type="video/mp4">
+        <a href="media/walkthrough.mp4">Download the demo video</a>.
+      </video>
+      <figcaption id="demo-caption">
+        <span>Guided Notes &middot; 1 min 24 sec &middot; Silent walkthrough</span>
+        <span>Prototype &middot; Fictional details &middot; Not legal advice</span>
+      </figcaption>
+    </figure>
+  </main>
+</body>
+</html>
